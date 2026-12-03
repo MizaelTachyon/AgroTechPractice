@@ -1,0 +1,160 @@
+{
+  "materials": [
+    {
+      "name": "Plastic_White",
+      "color": [
+        0.898,
+        0.9098,
+        0.8784
+      ],
+      "metallic": 0,
+      "smoothness": 0.38,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Plastic_Dark",
+      "color": [
+        0.149,
+        0.1765,
+        0.1882
+      ],
+      "metallic": 0,
+      "smoothness": 0.32,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Galvanized",
+      "color": [
+        0.6196,
+        0.6667,
+        0.6824
+      ],
+      "metallic": 0.85,
+      "smoothness": 0.49,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Brass",
+      "color": [
+        0.7216,
+        0.5686,
+        0.3216
+      ],
+      "metallic": 0.9,
+      "smoothness": 0.55,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Accent_Blue",
+      "color": [
+        0.098,
+        0.3294,
+        0.4235
+      ],
+      "metallic": 0,
+      "smoothness": 0.46,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Glass",
+      "color": [
+        0.7725,
+        0.8824,
+        0.8706
+      ],
+      "metallic": 0,
+      "smoothness": 0.85,
+      "alpha": 0.19,
+      "emission": false
+    },
+    {
+      "name": "Display_Floor",
+      "color": [
+        0.4117647058823529,
+        0.4392156862745098,
+        0.4588235294117647
+      ],
+      "metallic": 0,
+      "smoothness": 0.22,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Display_Platform",
+      "color": [
+        0.2823529411764706,
+        0.3137254901960784,
+        0.3411764705882353
+      ],
+      "metallic": 0,
+      "smoothness": 0.22,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Concrete_Floor",
+      "color": [
+        0.49804,
+        0.52941,
+        0.53725
+      ],
+      "metallic": 0,
+      "smoothness": 0.22,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Steel_Painted",
+      "color": [
+        0.25882,
+        0.34118,
+        0.37647
+      ],
+      "metallic": 0.55,
+      "smoothness": 0.43,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Pipe_PVC",
+      "color": [
+        0.42353,
+        0.48235,
+        0.50196
+      ],
+      "metallic": 0,
+      "smoothness": 0.42,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Safety_Yellow",
+      "color": [
+        0.85882,
+        0.66667,
+        0.19216
+      ],
+      "metallic": 0.15,
+      "smoothness": 0.42,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Lamp_Amber",
+      "color": [
+        1,
+        0.72,
+        0.28
+      ],
+      "metallic": 0,
+      "smoothness": 0.52,
+      "alpha": 1,
+      "emission": true
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "materials": [
+    {
+      "name": "Plastic_White",
+      "color": [
+        0.898,
+        0.9098,
+        0.8784
+      ],
+      "metallic": 0,
+      "smoothness": 0.38,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Plastic_Dark",
+      "color": [
+        0.149,
+        0.1765,
+        0.1882
+      ],
+      "metallic": 0,
+      "smoothness": 0.32,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Galvanized",
+      "color": [
+        0.6196,
+        0.6667,
+        0.6824
+      ],
+      "metallic": 0.85,
+      "smoothness": 0.49,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Accent_Blue",
+      "color": [
+        0.098,
+        0.3294,
+        0.4235
+      ],
+      "metallic": 0,
+      "smoothness": 0.46,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Rubber",
+      "color": [
+        0.1333,
+        0.1529,
+        0.1569
+      ],
+      "metallic": 0,
+      "smoothness": 0.19,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Display_Floor",
+      "color": [
+        0.4117647058823529,
+        0.4392156862745098,
+        0.4588235294117647
+      ],
+      "metallic": 0,
+      "smoothness": 0.22,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Display_Platform",
+      "color": [
+        0.2823529411764706,
+        0.3137254901960784,
+        0.3411764705882353
+      ],
+      "metallic": 0,
+      "smoothness": 0.22,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Panel_White",
+      "color": [
+        0.82745,
+        0.8549,
+        0.84706
+      ],
+      "metallic": 0.32,
+      "smoothness": 0.42,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Concrete_Floor",
+      "color": [
+        0.49804,
+        0.52941,
+        0.53725
+      ],
+      "metallic": 0,
+      "smoothness": 0.22,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Steel_Painted",
+      "color": [
+        0.25882,
+        0.34118,
+        0.37647
+      ],
+      "metallic": 0.55,
+      "smoothness": 0.43,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Forklift_Blue",
+      "color": [
+        0.1607843137254902,
+        0.39215686274509803,
+        0.48627450980392156
+      ],
+      "metallic": 0.15,
+      "smoothness": 0.48,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Crate_Green",
+      "color": [
+        0.17647058823529413,
+        0.39215686274509803,
+        0.2549019607843137
+      ],
+      "metallic": 0,
+      "smoothness": 0.38,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Crate_Blue",
+      "color": [
+        0.16862745098039217,
+        0.34901960784313724,
+        0.5215686274509804
+      ],
+      "metallic": 0,
+      "smoothness": 0.38,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Pallet_Wood",
+      "color": [
+        0.6352941176470588,
+        0.49411764705882355,
+        0.3215686274509804
+      ],
+      "metallic": 0,
+      "smoothness": 0.27,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Tomato_Red",
+      "color": [
+        0.6509803921568628,
+        0.1411764705882353,
+        0.12549019607843137
+      ],
+      "metallic": 0,
+      "smoothness": 0.55,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Tomato_Orange",
+      "color": [
+        0.7803921568627451,
+        0.38823529411764707,
+        0.16470588235294117
+      ],
+      "metallic": 0,
+      "smoothness": 0.45,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Warehouse_Sign",
+      "color": [
+        0.8784313725490196,
+        0.8980392156862745,
+        0.8784313725490196
+      ],
+      "metallic": 0,
+      "smoothness": 0.28,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Cold_Sign",
+      "color": [
+        0.8784313725490196,
+        0.8980392156862745,
+        0.8784313725490196
+      ],
+      "metallic": 0,
+      "smoothness": 0.28,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Waste_Sign",
+      "color": [
+        0.8784313725490196,
+        0.8980392156862745,
+        0.8784313725490196
+      ],
+      "metallic": 0,
+      "smoothness": 0.28,
+      "alpha": 1,
+      "emission": false
+    }
+  ]
+}

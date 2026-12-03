@@ -1,0 +1,124 @@
+{
+  "materials": [
+    {
+      "name": "GHX_Plastic_White",
+      "color": [
+        0.898,
+        0.9098,
+        0.8784
+      ],
+      "metallic": 0,
+      "smoothness": 0.38,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "GHX_Plastic_Dark",
+      "color": [
+        0.149,
+        0.1765,
+        0.1882
+      ],
+      "metallic": 0,
+      "smoothness": 0.32,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "GHX_Galvanized",
+      "color": [
+        0.6196,
+        0.6667,
+        0.6824
+      ],
+      "metallic": 0.85,
+      "smoothness": 0.49,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "GHX_Accent_Blue",
+      "color": [
+        0.098,
+        0.3294,
+        0.4235
+      ],
+      "metallic": 0,
+      "smoothness": 0.46,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "GHX_Display_Platform",
+      "color": [
+        0.2823529411764706,
+        0.3137254901960784,
+        0.3411764705882353
+      ],
+      "metallic": 0,
+      "smoothness": 0.22,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "GHX_Steel_Painted",
+      "color": [
+        0.25882,
+        0.34118,
+        0.37647
+      ],
+      "metallic": 0.55,
+      "smoothness": 0.43,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "GHX_LCD",
+      "color": [
+        0.55,
+        0.72,
+        0.56
+      ],
+      "metallic": 0,
+      "smoothness": 0.48,
+      "alpha": 1,
+      "emission": true
+    },
+    {
+      "name": "GHX_Soil",
+      "color": [
+        0.25,
+        0.18,
+        0.11
+      ],
+      "metallic": 0,
+      "smoothness": 0.14,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "GHX_Leaf",
+      "color": [
+        0.24,
+        0.44,
+        0.17
+      ],
+      "metallic": 0,
+      "smoothness": 0.31,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "GHX_Stem",
+      "color": [
+        0.3,
+        0.48,
+        0.21
+      ],
+      "metallic": 0,
+      "smoothness": 0.28,
+      "alpha": 1,
+      "emission": false
+    }
+  ]
+}

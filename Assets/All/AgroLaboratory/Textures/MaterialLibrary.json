@@ -1,0 +1,316 @@
+{
+  "materials": [
+    {
+      "name": "Plastic_White",
+      "color": [
+        0.898,
+        0.9098,
+        0.8784
+      ],
+      "metallic": 0,
+      "smoothness": 0.38,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Plastic_Translucent",
+      "color": [
+        0.8863,
+        0.9098,
+        0.8627
+      ],
+      "metallic": 0,
+      "smoothness": 0.32,
+      "alpha": 0.97,
+      "emission": false
+    },
+    {
+      "name": "Plastic_Dark",
+      "color": [
+        0.149,
+        0.1765,
+        0.1882
+      ],
+      "metallic": 0,
+      "smoothness": 0.32,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Galvanized",
+      "color": [
+        0.6196,
+        0.6667,
+        0.6824
+      ],
+      "metallic": 0.85,
+      "smoothness": 0.49,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Accent_Blue",
+      "color": [
+        0.098,
+        0.3294,
+        0.4235
+      ],
+      "metallic": 0,
+      "smoothness": 0.46,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Rubber",
+      "color": [
+        0.1333,
+        0.1529,
+        0.1569
+      ],
+      "metallic": 0,
+      "smoothness": 0.19,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Glass",
+      "color": [
+        0.7725,
+        0.8824,
+        0.8706
+      ],
+      "metallic": 0,
+      "smoothness": 0.9,
+      "alpha": 0.28,
+      "emission": false
+    },
+    {
+      "name": "Display_Floor",
+      "color": [
+        0.4117647058823529,
+        0.4392156862745098,
+        0.4588235294117647
+      ],
+      "metallic": 0,
+      "smoothness": 0.22,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Display_Platform",
+      "color": [
+        0.2823529411764706,
+        0.3137254901960784,
+        0.3411764705882353
+      ],
+      "metallic": 0,
+      "smoothness": 0.22,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Panel_White",
+      "color": [
+        0.82745,
+        0.8549,
+        0.84706
+      ],
+      "metallic": 0.32,
+      "smoothness": 0.42,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Concrete_Floor",
+      "color": [
+        0.49804,
+        0.52941,
+        0.53725
+      ],
+      "metallic": 0,
+      "smoothness": 0.22,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Steel_Painted",
+      "color": [
+        0.25882,
+        0.34118,
+        0.37647
+      ],
+      "metallic": 0.55,
+      "smoothness": 0.43,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Safety_Yellow",
+      "color": [
+        0.85882,
+        0.66667,
+        0.19216
+      ],
+      "metallic": 0.15,
+      "smoothness": 0.42,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Lab_Sign",
+      "color": [
+        0.8705882352941177,
+        0.8901960784313725,
+        0.8862745098039215
+      ],
+      "metallic": 0,
+      "smoothness": 0.4,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Lab_Monitor",
+      "color": [
+        0.035,
+        0.045,
+        0.055
+      ],
+      "metallic": 0,
+      "smoothness": 0.83,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Lab_RPM",
+      "color": [
+        0.12156862745098039,
+        0.21176470588235294,
+        0.2549019607843137
+      ],
+      "metallic": 0,
+      "smoothness": 0.4,
+      "alpha": 1,
+      "emission": true
+    },
+    {
+      "name": "Lab_Worktop",
+      "color": [
+        0.2549019607843137,
+        0.3215686274509804,
+        0.3411764705882353
+      ],
+      "metallic": 0,
+      "smoothness": 0.32,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Lab_Glass",
+      "color": [
+        0.8235294117647058,
+        0.9098039215686274,
+        0.9058823529411765
+      ],
+      "metallic": 0,
+      "smoothness": 0.88,
+      "alpha": 0.27,
+      "emission": false
+    },
+    {
+      "name": "Lab_Liquid",
+      "color": [
+        0.7764705882352941,
+        0.6431372549019608,
+        0.3607843137254902
+      ],
+      "metallic": 0,
+      "smoothness": 0.55,
+      "alpha": 0.72,
+      "emission": false
+    },
+    {
+      "name": "Lab_Optics",
+      "color": [
+        0.2549019607843137,
+        0.4235294117647059,
+        0.4549019607843137
+      ],
+      "metallic": 0,
+      "smoothness": 0.92,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Lab_BlueFabric",
+      "color": [
+        0.1843137254901961,
+        0.3058823529411765,
+        0.3803921568627451
+      ],
+      "metallic": 0,
+      "smoothness": 0.15,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Lab_Wood",
+      "color": [
+        0.6627450980392157,
+        0.5803921568627451,
+        0.4627450980392157
+      ],
+      "metallic": 0,
+      "smoothness": 0.35,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Lab_Mark",
+      "color": [
+        0.2196078431372549,
+        0.3137254901960784,
+        0.33725490196078434
+      ],
+      "metallic": 0,
+      "smoothness": 0.25,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Lab_KeyLegend",
+      "color": [
+        0.13725490196078433,
+        0.14901960784313725,
+        0.1607843137254902
+      ],
+      "metallic": 0,
+      "smoothness": 0.22,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Lab_ReagentLabel",
+      "color": [
+        0.8745098039215686,
+        0.8862745098039215,
+        0.8745098039215686
+      ],
+      "metallic": 0,
+      "smoothness": 0.35,
+      "alpha": 1,
+      "emission": false
+    },
+    {
+      "name": "Lab_SeedLabel",
+      "color": [
+        0.8745098039215686,
+        0.8862745098039215,
+        0.8745098039215686
+      ],
+      "metallic": 0,
+      "smoothness": 0.35,
+      "alpha": 1,
+      "emission": false
+    }
+  ]
+}
