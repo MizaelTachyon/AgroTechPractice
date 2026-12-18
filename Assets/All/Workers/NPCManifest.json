@@ -1,0 +1,296 @@
+{
+  "characters": [
+    {
+      "role": "Agronomist",
+      "humanoid": true,
+      "height": 1.78,
+      "triangles": 17363,
+      "materials": [
+        {
+          "name": "Wolf3D_Eye",
+          "albedo": "baseColor.jpg",
+          "normal": "",
+          "metalSmooth": "",
+          "cutout": false
+        },
+        {
+          "name": "Wolf3D_Skin",
+          "albedo": "baseColor.001.jpg",
+          "normal": "",
+          "metalSmooth": "",
+          "cutout": false
+        },
+        {
+          "name": "Wolf3D_Teeth",
+          "albedo": "Wolf3D_Teeth.jpg",
+          "normal": "",
+          "metalSmooth": "",
+          "cutout": false
+        },
+        {
+          "name": "Wolf3D_Hair",
+          "albedo": "baseColor.002.jpg",
+          "normal": "hair-10-N.jpg",
+          "metalSmooth": "",
+          "cutout": false
+        },
+        {
+          "name": "Wolf3D_Glasses",
+          "albedo": "glasses-01-D.png",
+          "normal": "",
+          "metalSmooth": "",
+          "cutout": false
+        },
+        {
+          "name": "Wolf3D_Body",
+          "albedo": "baseColor.003.jpg",
+          "normal": "Wolf3D_Male_Athletic_nm.jpg",
+          "metalSmooth": "",
+          "cutout": false
+        },
+        {
+          "name": "Wolf3D_Outfit_Bottom",
+          "albedo": "outfit-m-casualtie-04-v2-bottom-D.jpg",
+          "normal": "outfit-m-casualtie-04-v2-bottom-N.jpg",
+          "metalSmooth": "",
+          "cutout": false
+        },
+        {
+          "name": "Wolf3D_Outfit_Footwear",
+          "albedo": "outfit-m-casualtie-04-v2-footwear-D.jpg",
+          "normal": "outfit-m-casualtie-04-v2-footwear-N.jpg",
+          "metalSmooth": "",
+          "cutout": false
+        },
+        {
+          "name": "Wolf3D_Outfit_Top",
+          "albedo": "outfit-m-casualtie-04-v2-top-D.jpg",
+          "normal": "outfit-m-casualtie-04-v2-top-N.jpg",
+          "metalSmooth": "",
+          "cutout": false
+        }
+      ]
+    },
+    {
+      "role": "HarvestWorker",
+      "humanoid": true,
+      "height": 1.67,
+      "triangles": 14918,
+      "materials": [
+        {
+          "name": "Wolf3D_Eye",
+          "albedo": "baseColor.jpg",
+          "normal": "",
+          "metalSmooth": "",
+          "cutout": false
+        },
+        {
+          "name": "Wolf3D_Skin",
+          "albedo": "baseColor.001.jpg",
+          "normal": "",
+          "metalSmooth": "",
+          "cutout": false
+        },
+        {
+          "name": "Wolf3D_Teeth",
+          "albedo": "Wolf3D_Teeth.jpg",
+          "normal": "",
+          "metalSmooth": "",
+          "cutout": false
+        },
+        {
+          "name": "M_Hair_60",
+          "albedo": "baseColor.002.jpg",
+          "normal": "hair-60-N.jpg",
+          "metalSmooth": "",
+          "cutout": false
+        },
+        {
+          "name": "Wolf3D_Body",
+          "albedo": "baseColor.003.jpg",
+          "normal": "Wolf3D-fullbody-f-N.jpg",
+          "metalSmooth": "",
+          "cutout": false
+        },
+        {
+          "name": "Wolf3D_Outfit_Bottom",
+          "albedo": "outfit-mechanic-01-v2-f-bottom-D.jpg",
+          "normal": "outfit-mechanic-01-v2-f-bottom-N.jpg",
+          "metalSmooth": "",
+          "cutout": false
+        },
+        {
+          "name": "Wolf3D_Outfit_Footwear",
+          "albedo": "outfit-mechanic-01-v2-f-footwear-D.jpg",
+          "normal": "outfit-mechanic-01-v2-f-footwear-N.jpg",
+          "metalSmooth": "",
+          "cutout": false
+        },
+        {
+          "name": "Wolf3D_Outfit_Top",
+          "albedo": "outfit-mechanic-01-v2-f-top-D.jpg",
+          "normal": "outfit-mechanic-01-v2-f-top-N.jpg",
+          "metalSmooth": "",
+          "cutout": false
+        }
+      ]
+    },
+    {
+      "role": "ForkliftDriver",
+      "humanoid": true,
+      "height": 1.78,
+      "triangles": 13140,
+      "materials": [
+        {
+          "name": "Wolf3D_Eye",
+          "albedo": "baseColor.jpg",
+          "normal": "",
+          "metalSmooth": "",
+          "cutout": false
+        },
+        {
+          "name": "Wolf3D_Skin",
+          "albedo": "baseColor.001.jpg",
+          "normal": "",
+          "metalSmooth": "",
+          "cutout": false
+        },
+        {
+          "name": "Wolf3D_Teeth",
+          "albedo": "Wolf3D_Teeth.jpg",
+          "normal": "",
+          "metalSmooth": "",
+          "cutout": false
+        },
+        {
+          "name": "Wolf3D_Glasses",
+          "albedo": "glasses-72-D.png",
+          "normal": "",
+          "metalSmooth": "",
+          "cutout": true
+        },
+        {
+          "name": "Wolf3D_Headwear",
+          "albedo": "headwear-beanie-02-D.jpg",
+          "normal": "headwear-beanie-02-N.jpg",
+          "metalSmooth": "",
+          "cutout": false
+        },
+        {
+          "name": "Wolf3D_Body",
+          "albedo": "baseColor.002.jpg",
+          "normal": "Wolf3D-fullbody-template-m-v2-N.jpg",
+          "metalSmooth": "",
+          "cutout": false
+        },
+        {
+          "name": "Wolf3D_Outfit_Bottom",
+          "albedo": "outfit-mechanic-01-v2-m-bottom-D.jpg",
+          "normal": "outfit-mechanic-01-v2-m-bottom-N.jpg",
+          "metalSmooth": "",
+          "cutout": false
+        },
+        {
+          "name": "Wolf3D_Outfit_Footwear",
+          "albedo": "outfit-mechanic-01-v2-m-footwear-D.jpg",
+          "normal": "outfit-mechanic-01-v2-m-footwear-N.jpg",
+          "metalSmooth": "",
+          "cutout": false
+        },
+        {
+          "name": "Wolf3D_Outfit_Top",
+          "albedo": "outfit-mechanic-01-v2-m-top-D.jpg",
+          "normal": "outfit-mechanic-01-v2-m-top-N.jpg",
+          "metalSmooth": "",
+          "cutout": false
+        }
+      ]
+    },
+    {
+      "role": "GeneralWorker",
+      "humanoid": true,
+      "height": 1.78,
+      "triangles": 14780,
+      "materials": [
+        {
+          "name": "Wolf3D_Eye",
+          "albedo": "baseColor.jpg",
+          "normal": "",
+          "metalSmooth": "",
+          "cutout": false
+        },
+        {
+          "name": "Wolf3D_Skin",
+          "albedo": "baseColor.001.jpg",
+          "normal": "",
+          "metalSmooth": "",
+          "cutout": false
+        },
+        {
+          "name": "Wolf3D_Teeth",
+          "albedo": "Wolf3D_Teeth.jpg",
+          "normal": "",
+          "metalSmooth": "",
+          "cutout": false
+        },
+        {
+          "name": "Wolf3D_Hair",
+          "albedo": "baseColor.002.jpg",
+          "normal": "hair-58-N.jpg",
+          "metalSmooth": "",
+          "cutout": false
+        },
+        {
+          "name": "Wolf3D_Body",
+          "albedo": "baseColor.003.jpg",
+          "normal": "Wolf3D_Male_Athletic_nm.jpg",
+          "metalSmooth": "",
+          "cutout": false
+        },
+        {
+          "name": "Wolf3D_Outfit_Bottom",
+          "albedo": "pants-06-03-D.jpg",
+          "normal": "pants-06-03-N.jpg",
+          "metalSmooth": "",
+          "cutout": false
+        },
+        {
+          "name": "Wolf3D_Outfit_Footwear",
+          "albedo": "sneakers-06-02-D.jpg",
+          "normal": "sneakers-06-02-N.jpg",
+          "metalSmooth": "",
+          "cutout": false
+        },
+        {
+          "name": "Wolf3D_Outfit_Top",
+          "albedo": "jacket-03-01-D.jpg",
+          "normal": "jacket-03-01-N.jpg",
+          "metalSmooth": "",
+          "cutout": false
+        }
+      ]
+    },
+    {
+      "role": "SanitaryWorker",
+      "humanoid": false,
+      "height": 1.78,
+      "triangles": 33274,
+      "materials": [
+        {
+          "name": "2",
+          "albedo": "BaseColor.jpg",
+          "normal": "Normal_map.png",
+          "metalSmooth": "MetallicSmoothness.png",
+          "cutout": false
+        },
+        {
+          "name": "1",
+          "albedo": "BaseColor.jpg",
+          "normal": "Normal_map.png",
+          "metalSmooth": "MetallicSmoothness.png",
+          "cutout": false
+        }
+      ]
+    }
+  ]
+}
